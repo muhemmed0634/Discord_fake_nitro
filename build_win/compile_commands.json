@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/cachy/Documents/dc_nitro_checker/build_win",
+  "command": "/usr/bin/x86_64-w64-mingw32-g++ -DNOMINMAX -D_WIN32_WINNT=0x0601 @CMakeFiles/nitro_checker.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O3 -o CMakeFiles/nitro_checker.dir/src/main.cpp.obj -c /home/cachy/Documents/dc_nitro_checker/src/main.cpp",
+  "file": "/home/cachy/Documents/dc_nitro_checker/src/main.cpp",
+  "output": "CMakeFiles/nitro_checker.dir/src/main.cpp.obj"
+}
+]

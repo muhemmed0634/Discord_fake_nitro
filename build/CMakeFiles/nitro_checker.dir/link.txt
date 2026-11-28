@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/nitro_checker.dir/link.d CMakeFiles/nitro_checker.dir/src/main.cpp.o -o nitro_checker

@@ -1,0 +1,3 @@
+/usr/bin/cmake -E rm -f CMakeFiles/nitro_checker.dir/objects.a
+/usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/nitro_checker.dir/objects.a @CMakeFiles/nitro_checker.dir/objects1.rsp
+/usr/bin/x86_64-w64-mingw32-g++ -O3 -DNDEBUG -static -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles/nitro_checker.dir/objects.a -Wl,--no-whole-archive -o nitro_checker.exe -Wl,--out-implib,libnitro_checker.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/nitro_checker.dir/linkLibs.rsp

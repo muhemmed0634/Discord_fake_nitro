@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/cachy/Documents/dc_nitro_checker/build",
+  "command": "/usr/bin/c++  -I/home/cachy/Documents/dc_nitro_checker/include -O3 -DNDEBUG -std=c++17 -Wall -Wextra -O3 -o CMakeFiles/nitro_checker.dir/src/main.cpp.o -c /home/cachy/Documents/dc_nitro_checker/src/main.cpp",
+  "file": "/home/cachy/Documents/dc_nitro_checker/src/main.cpp",
+  "output": "CMakeFiles/nitro_checker.dir/src/main.cpp.o"
+}
+]
